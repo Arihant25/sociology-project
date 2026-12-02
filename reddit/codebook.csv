@@ -1,0 +1,26 @@
+code,type,definition,units_coded_by_coder_A
+ST_CONDEMN,stance,"treats cheating in hiring as wrong, shameful or harmful.",103
+ST_EXCUSE,stance,"defends, excuses, normalises or recommends cheating.",45
+ST_AMBIV,stance,"weighs both sides, or describes cheating as a tradeoff without a clear verdict.",25
+ST_NEUTRAL,stance,describes or asks about cheating with no evaluation.,110
+STRAIN,theory (deductive),"job-market pressure, competition, high stakes, unemployment, family/financial pressure as a reason people cheat (Merton; Agnew).",30
+RELDEP,theory (deductive),"resentment or demoralisation of honest candidates who lose out to cheaters; feeling ""left behind"" or that honesty is punished (relative deprivation; Agnew's strain from unfair treatment).",45
+PREVALENCE,theory (deductive),"claims that cheating is widespread, ""everyone"" does it, or gives estimates of how common it is (differential association; perceived norm).",65
+LEARNING,theory (deductive),"describes how cheating methods, tools or contacts are shared, taught or organised among peers (Sutherland; Akers).",28
+N_CONDEMN,theory (deductive),"condemnation of the condemners: the test, LeetCode/DSA, OAs, or companies are illegitimate, irrelevant or themselves dishonest (e.g. ""companies use AI to reject us"") (Sykes & Matza).",40
+N_RESP,theory (deductive),"denial of responsibility / necessity: ""no choice"", ""forced"", ""have to cheat to compete"" (Sykes & Matza; Minor).",22
+N_INJURY,theory (deductive),"denial of injury: cheating harms no one, or the job doesn't need these skills, ""I can do the job anyway"" (Sykes & Matza).",11
+N_LOYALTY,theory (deductive),"appeal to higher loyalties: helping friends, group solidarity, family duty (Sykes & Matza).",0
+OPPORTUNITY,theory (deductive),"cheating is easy, undetectable, tools work, proctoring is weak, remote/online format enables it (routine activity / rational choice).",40
+DETERRENCE,theory (deductive),"detection, getting caught, consequences, blacklisting, interviewers spotting cheaters, anti-cheating measures (rational choice / deterrence).",78
+LABEL,theory (deductive),"labels cheaters as frauds, ""scum"", incompetent, morally lesser; status degradation (Becker, labelling).",22
+INSTITUTION,theory (deductive),"blames or describes colleges / placement cells / companies tolerating, enabling or responding to cheating at the institutional level (institutional anomie).",22
+REFORM,theory (deductive),"proposes or predicts changing hiring (in-person rounds, whiteboards, different tests, dual cameras).",34
+AFTERMATH,theory (deductive),"what happens to cheaters after they get the job (struggle, found out, fine).",16
+IRR,relevance,"Irrelevant to cheating in hiring (jokes, off-topic, one-word replies). Used alone.",49
+EM_INDUSTRY,"emergent (inductive, added by Coder A)","Cheating as a commercial product or business: paid AI interview-assist tools, their pricing, marketing or astroturfing, founders, data leaks, claims about being ""undetectable"", and anti-cheating startups that sell the counter-product.",31
+EM_FALSEACC,"emergent (inductive, added by Coder A)","Honest candidates suspected or accused of cheating, e.g. because of eye movements, camera angle, note-taking, or because they answered too fluently or too fast. Covers the side effects of surveillance on people who did not cheat.",12
+EM_ETHNIC,"emergent (inductive, added by Coder A)","Cheating framed in national, ethnic, racial or cultural terms, e.g. as an ""Indian"" or ""low-trust society"" problem, or the rejection of that framing.",12
+EM_FATALISM,"emergent (inductive, added by Coder A)","Resigned acceptance that hiring is unfair or comes down to luck (""life isn't fair"", ""the world belongs to cheaters""). It neither excuses nor condemns. It closes the moral question instead.",8
+EM_AIWORK,"emergent (inductive, added by Coder A)","The argument that using AI in an interview is not really cheating, or should be allowed, because engineers use AI on the job. It blurs the line around what counts as cheating.",5
+EM_RETREAT,"emergent (inductive, added by Coder A)","The speaker withdraws, or plans to withdraw, from the tech job market (farming, plumbing, fast food) in response to hiring dysfunction and cheating. This is Merton's retreatism.",1
